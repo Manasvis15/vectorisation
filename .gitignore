@@ -5,3 +5,6 @@ ocr/
 layout/
 chunks/
 __pycache__/
+eval/*.csv
+eval/*.jsonl
+manifest.jsonl
