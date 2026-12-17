@@ -1,2 +1,7 @@
 
-.venv/raw/pages/ocr/layout/chunks/
+.venv/raw/pages/ocr/layout/chunks/.venv/
+raw/
+pages/
+ocr/
+layout/
+chunks/
