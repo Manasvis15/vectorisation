@@ -8,3 +8,11 @@ __pycache__/
 eval/*.csv
 eval/*.jsonl
 manifest.jsonl
+clean/
+eval/before_after/
+pages/
+ocr/
+pages/
+ocr/
+eval/
+.env
