@@ -16,3 +16,9 @@ pages/
 ocr/
 eval/
 .env
+
+sorted/
+
+summaries/
+
+eval/
